@@ -13,8 +13,8 @@ from aiogram.filters import Command
 # -----------------------------
 #  CONFIG
 # -----------------------------
-TOKEN = "ENTER_YOUR_TOKEN"   # <-- अपने bot token डालें
-OWNER_ID = 123456789        # <-- अपना Telegram user id डालें
+TOKEN = "8378815591:AAF-zXqGGyXgiOQa9vhHWnoHYAsjnHPTMqE"   # <-- अपने bot token डालें
+OWNER_ID = 6437994839        # <-- अपना Telegram user id डालें
 
 COMMAND_FILE = "commands.txt"
 DOWNLOAD_FOLDER = "downloads"
